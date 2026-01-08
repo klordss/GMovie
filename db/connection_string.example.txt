@@ -1,0 +1,24 @@
+-- SQL Server Connection String for GMovieDb
+-- This connection string uses SQL Authentication
+
+Server=localhost;Database=GMovieDb;User Id=YOUR_USERNAME;Password=YOUR_PASSWORD;TrustServerCertificate=true;Encrypt=false;
+
+-- Connection String Breakdown:
+-- Server=localhost              → Your local SQL Server instance
+-- Database=GMovieDb              → Our movie database (will be created)
+-- User Id=YOUR_USERNAME          → Your SQL Server username
+-- Password=YOUR_PASSWORD         → Your SQL Server password
+-- TrustServerCertificate=true    → Bypass certificate validation (dev only)
+-- Encrypt=false                  → No encryption (dev only)
+
+-- For .NET applications, use this format in appsettings.json:
+-- "Server=localhost;Database=GMovieDb;User Id=YOUR_USERNAME;Password=YOUR_PASSWORD;TrustServerCertificate=true;Encrypt=false;"
+
+-- Security Notes:
+-- 1. NEVER commit the actual connection_string.txt with real credentials
+-- 2. Use Windows Authentication in production when possible
+-- 3. Store passwords securely using:
+--    - Azure Key Vault
+--    - Environment variables
+--    - Secret Manager (dotnet user-secrets)
+

@@ -1,0 +1,6 @@
+@GMovie.GraphQL_HostAddress = http://localhost:5215
+
+GET {{GMovie.GraphQL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

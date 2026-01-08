@@ -1,0 +1,9 @@
+# Ignore CSV data files (too large for git)
+*.csv
+*.zip
+
+# Keep README
+!README.md
+!.gitignore
+
+
